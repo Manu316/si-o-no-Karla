@@ -33,7 +33,5 @@ siBtn.addEventListener('click', () => {
     
     celebration.style.display = 'flex';
     
-    audioCelebracion.play().catch(error => {
-        console.log("El navegador bloqueó la reproducción automática hasta que el usuario interactúe.");
-    });
+
 });
