@@ -1,0 +1,71 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #fce4ec;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    background: #fce4ec;
+    border-radius: 25px;
+    max-width: 90%;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 200px;
+    width: 100%;
+}
+
+button {
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 25px;
+    font-size: 20px;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+#siBtn {
+    background-color: #4caf50;
+    color: white;
+}
+
+#noBtn {
+    background-color: #f44336;
+    color: white;
+}
+
+.celebration {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+    text-align: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.celebration img {
+    margin-bottom: 20px;
+}
+
+#rocaImg {
+    width: 250px;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
